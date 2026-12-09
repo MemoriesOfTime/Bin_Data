@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-10-28T12:39:33Z",
-  "count": 43,
+  "generated_at": "2026-12-09T05:17:14Z",
+  "count": 44,
   "zip": {
     "file": "palettes.zip",
-    "size": 3145821,
-    "sha256": "7be1f9be00c535d67b129253cb7585c95cd3f58a250a72ac3f89a4c4aa9af2ed",
-    "file_count": 43
+    "size": 3235691,
+    "sha256": "67aac94248c246a677777d09a11ea9ce768efdee8775913ac66982be1a3a7a04",
+    "file_count": 44
   },
   "palettes": [
     {
@@ -280,6 +280,13 @@
       "netease": false,
       "size": 161064,
       "sha256": "9f1bf5f6bde93a353e5aa13dfe2fd8beb9ec8a0685cc9b4668ec2df6bf7de7d3"
+    },
+    {
+      "file": "vanilla_palette_2259.nbt",
+      "protocol": 2259,
+      "netease": false,
+      "size": 116951,
+      "sha256": "53d1cedbdea5f0e2573698bb422a010f00de1c44545eddd4943da382ce3ceb5f"
     },
     {
       "file": "vanilla_palette_netease_686.nbt",
